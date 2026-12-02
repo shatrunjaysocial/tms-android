@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Shatrunjay TMS</string>
+    <!-- ===== EDIT THIS ONE LINE: your live HTTPS address ===== -->
+    <string name="app_url" translatable="false">https://shatrunjaygroup.com/task-manager/login.php</string>
+</resources>
